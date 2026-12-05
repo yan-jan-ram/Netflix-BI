@@ -169,13 +169,13 @@ A business-level overview of Netflix's entire catalog.
 
 ## Key Features
 
-✔ Interactive show search  
-✔ Dynamic filtering across director, cast, category  
-✔ World map visual for content distribution  
-✔ Time trend & rating-wise analytics  
-✔ Genre-level insights  
-✔ No DAX — clean visual modeling approach  
-✔ Excel-based data transformation  
+Interactive show search  
+Dynamic filtering across director, cast, category  
+World map visual for content distribution  
+Time trend & rating-wise analytics  
+Genre-level insights  
+No DAX — clean visual modeling approach  
+Excel-based data transformation  
 
 ## Project Structure
 ```
