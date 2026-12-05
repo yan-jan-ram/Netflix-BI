@@ -3,14 +3,14 @@
 ![Excel](https://img.shields.io/badge/Data%20Cleaning-Excel-blue?logo=microsoft-excel)
 ![Dataset](https://img.shields.io/badge/Dataset-Netflix%20Titles-darkblue)
 
-# 🎬 Netflix BI Dashboard  
+# Netflix BI Dashboard  
 An interactive Power BI dashboard that analyzes Netflix’s global content catalog — including **movies, TV shows, genres, ratings, release trends, and country-level distribution**.
 
 This project provides a visually rich and business-focused understanding of content production and release behavior on Netflix.
 
 ---
 
-## 📌 Business Objective
+## Business Objective
 
 The goal of this project is to help content & strategy teams answer:
 
@@ -29,7 +29,7 @@ The dashboard is designed for **quick insights + detailed show-level exploration
 
 ---
 
-## 🧩 Dataset
+## Dataset
 
 Source: Kaggle – *Netflix Movies and TV Shows Dataset*
 
@@ -43,7 +43,7 @@ Files used:
 | `country.csv` | Country where the show was produced |
 | `description.csv` | Show summary |
 
-### 🔧 Excel Pre-processing
+### Excel Pre-processing
 Because the dataset was split across multiple CSV files, Excel was used to:
 
 - Clean missing values  
@@ -53,7 +53,7 @@ Because the dataset was split across multiple CSV files, Excel was used to:
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Power BI Desktop**
   - Data modeling
@@ -68,7 +68,7 @@ Because the dataset was split across multiple CSV files, Excel was used to:
 
 ---
 
-## 🗂️ Data Model
+## Data Model
 
 The Power BI model uses **1-to-many relationships** with `show_id` as the key:
 ```
@@ -86,28 +86,28 @@ titles (main table)
 
 ---
 
-## 📊 Power BI Dashboard – Pages & Insights
+## Power BI Dashboard – Pages & Insights
 
 ---
 
-### **📄 Page 1 – Show Details Viewer**
+### **Page 1 – Show Details Viewer**
 
 A full **show-level profile** UI:
 
-#### 🔎 Search box
+#### Search box
 Select any movie/TV show (e.g., `#Alive`, Money Heist, Stranger Things).
 
-#### 📝 Show Information Card
+#### Show Information Card
 - **Year Released**
 - **Rating**
 - **Description**
 
-#### 🧩 Categorization Panels
+#### Categorization Panels
 - Category (genre)
 - Directed by
 - Cast list
 
-#### 🌍 Shows Released by Countries (map)
+#### Shows Released by Countries (map)
 - Highlights which countries released **that particular show**
 - Red bubbles sized by count
 
@@ -116,7 +116,7 @@ Select any movie/TV show (e.g., `#Alive`, Money Heist, Stranger Things).
 
 ---
 
-### **📄 Page 2 – Netflix Global Insights Dashboard**
+### **Page 2 – Netflix Global Insights Dashboard**
 
 A business-level overview of Netflix's entire catalog.
 
@@ -124,7 +124,7 @@ A business-level overview of Netflix's entire catalog.
 ![Show Details](screenshots/dashboard_2.png)
 ---
 
-### 🎞️ **1. Shows Added by Date**
+### **1. Shows Added by Date**
 - Bar chart showing content count for each rating  
 - **TV-MA** is the most frequent rating  
 - Family-safe ratings show expected lower volume  
@@ -133,7 +133,7 @@ A business-level overview of Netflix's entire catalog.
 
 ---
 
-### 🌐 **2. Shows Released by Countries**
+### **2. Shows Released by Countries**
 - Interactive world map  
 - Large clusters in:
   - USA  
@@ -146,7 +146,7 @@ A business-level overview of Netflix's entire catalog.
 
 ---
 
-### 🎭 **3. Top 10 Genres**
+### **3. Top 10 Genres**
 - Ranked bar chart showing genre popularity  
 - Most dominant:
   - International Movies  
@@ -158,7 +158,7 @@ A business-level overview of Netflix's entire catalog.
 
 ---
 
-### 🎞️ **4. Shows Added by Rating**
+### **4. Shows Added by Rating**
 - Bar chart showing content count for each rating  
 - **TV-MA** is the most frequent rating  
 - Family-safe ratings show expected lower volume  
@@ -167,7 +167,7 @@ A business-level overview of Netflix's entire catalog.
 
 ---
 
-## 🧾 Key Features
+## Key Features
 
 ✔ Interactive show search  
 ✔ Dynamic filtering across director, cast, category  
@@ -177,7 +177,7 @@ A business-level overview of Netflix's entire catalog.
 ✔ No DAX — clean visual modeling approach  
 ✔ Excel-based data transformation  
 
-## 📁 Project Structure
+## Project Structure
 ```
 Netflix-BI/
 │
@@ -186,7 +186,7 @@ Netflix-BI/
 ├── screenshots/ → Images for README
 └── README.md
 ```
-## ⭐ Outcome
+## Outcome
 
 This dashboard helps stakeholders and content analysts:
 
